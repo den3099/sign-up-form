@@ -27,3 +27,16 @@ function nameValidation() {
         document.getElementById("sign-up-btn").disabled = false;
     }
 };
+
+function entriesValidation() {
+    let email = document.getElementById("email");
+    let phoneNumber = document.getElementById("phone-number");
+
+    if (email.validity.valid) {
+        document.getElementById("sign-up-btn").disabled = false;
+    } else if (phoneNumber.validity.valid) {
+        document.getElementById("sign-up-btn").disabled = false;
+    } else {
+        document.getElementById("sign-up-btn").disabled = true;
+    }
+}
