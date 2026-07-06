@@ -28,22 +28,52 @@
         <form id="sign-up-form">
             <legend>Let's do this!</legend>
             <label for="first-name">First Name</label>
-            <input id="first-name" name="first-name" type="text"></input>
+            <input
+              id="first-name"
+              class="name-input"
+              name="first-name"
+              type="text"
+              pattern="[A-Za-z]{2,}"
+              onchange="nameValidation()"
+              required>
+            </input>
 
             <label for="last-name">Last Name</label>
-            <input id="last-name" name="last-name" type="text"></input>
+            <input
+              id="last-name"
+              class="name-input"
+              name="last-name"
+              type="text"
+              pattern="[A-Za-z]{2,}"
+              onchange="nameValidation()"
+              required>
+            </input>
 
             <label for="email">Email</label>
-            <input id="email" name="email" type="email"></input>
+            <input id="email" name="email" type="email" required></input>
 
             <label for="phone-number">Phone Number</label>
-            <input id="phone-number" name="phone-number" type="tel"></input>
+            <input id="phone-number" name="phone-number" type="tel" required></input>
 
             <label for="password">Password</label>
-            <input id="password" name="password" type="password"></input>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              minlength="6"
+              maxlength="16"
+              onchange="passwordValidation()"
+              required>
+            </input>
 
             <label for="confirm-password">Confirm Password</label>
-            <input id="confirm-password" name="confirm-password" type="password"></input>
+            <input
+              id="confirm-password"
+              name="confirm-password"
+              type="password"
+              onchange="passwordValidation()"
+              required>
+            </input>
         </form>
 
         <button type="submit" form="sign-up-form">Create Account</button>
