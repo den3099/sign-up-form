@@ -1,15 +1,13 @@
-const form = document.querySelector("#form-section");
-
 function passwordValidation() {
     let password = document.getElementById("password");
     let confirmPassword = document.getElementById("confirm-password");
 
     if (password.value === confirmPassword.value) {
         confirmPassword.setCustomValidity("");
-        document.getElementById("button").disabled = false;
+        document.getElementById("sign-up-btn").disabled = false;
     } else {
         confirmPassword.setCustomValidity("Passwords do not match");
-        document.getElementById("button").disabled = false;
+        document.getElementById("sign-up-btn").disabled = true;
     };
 };
 
@@ -19,13 +17,13 @@ function nameValidation() {
 
     if (firstName.validity.patternMismatch) {
         firstName.setCustomValidity("Only letters are allowed. Must be at least 2 characters long.");
+        document.getElementById("sign-up-btn").disabled = true;
+    } else if (lastName.validity.patternMismatch) {
+        lastName.setCustomValidity("Only letters are allowed. Must be at least 2 characters long.");
+        document.getElementById("sign-up-btn").disabled = true;
     } else {
         firstName.setCustomValidity("");
-    }
-
-    if (lastName.validity.patternMismatch) {
-        lastName.setCustomValidity("Only letters are allowed. Must be at least 2 characters long.");
-    } else {
         lastName.setCustomValidity("");
-    };
+        document.getElementById("sign-up-btn").disabled = false;
+    }
 };

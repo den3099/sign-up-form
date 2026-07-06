@@ -33,7 +33,7 @@
               class="name-input"
               name="first-name"
               type="text"
-              pattern="[A-Za-z]{2,}"
+              pattern="[A-Za-z ]{2,}"
               onchange="nameValidation()"
               required>
             </input>
@@ -44,7 +44,7 @@
               class="name-input"
               name="last-name"
               type="text"
-              pattern="[A-Za-z]{2,}"
+              pattern="[A-Za-z ]{2,}"
               onchange="nameValidation()"
               required>
             </input>
@@ -76,7 +76,7 @@
             </input>
         </form>
 
-        <button type="submit" form="sign-up-form">Create Account</button>
+        <button id="sign-up-btn" type="submit" form="sign-up-form">Create Account</button>
         <p>Already have an account? <a href="#">Log in</a></p>
     </section>
 </body>
