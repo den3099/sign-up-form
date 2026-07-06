@@ -1,3 +1,184 @@
-#logo-section img{
-    height: 100px;
+@font-face {
+    font-family: "Norse";
+    src: url("fonts/norse/Norse.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Norsebold";
+    src: url("fonts/norse/Norsebold.otf") format("opentype");
+    font-weight: bold;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+#logo-section {
+    position: relative;
+    width: 36%;
+    height: 100vh;
+    display: flex;
+}
+
+#logo-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#logo-div {
+    position: absolute;
+    top: 30%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+}
+
+#logo {
+    width: 50px;
+    height: auto;
+}
+
+#logo-section > p:last-child {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+#form-section {
+    width: 63%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #fdfdfd;
+}
+
+#logo-text {
+    font-family: "Norsebold", "Norse", sans-serif;
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+#form-section > p:first-child {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 2rem;
+    padding: 2rem;
+}
+
+#form-section > p:last-child {
+    font-size: 14px;
+    padding: 1px 40px;
+}
+
+a {
+    color: #596D48;
+    text-decoration: none;
+}
+
+#sign-up-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: left;
+    width: 100%;
+    padding: 1rem 2rem;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+legend {
+    font-size: 20px;
+    font-weight: bold;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+#sign-up-form > div {
+    width: 50%;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+label,
+input {
+    margin-bottom: 0.2rem;
+    padding: 0.5rem;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 100;
+}
+
+input {
+    width: 80%;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #E5E7EB;
+    border-radius: 4px;
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
+input:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+button {
+    width: 40%;
+    margin: 1rem 2rem;
+    padding: 1rem;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #596D48;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+#sign-up-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+#sign-up-btn:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    box-shadow: none;
+    cursor: not-allowed;
 }

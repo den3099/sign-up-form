@@ -10,12 +10,16 @@
 <body>
     <section id="logo-section">
         <img src="images/halie-west-25xggax4bSA-unsplash.jpg" alt="Logo Background" id="logo-background">
-        <div>
-            <figure>
-                <img src="images/odin-lined.png" alt="Logo" id="logo">
-                <figcaption>ODIN</figcaption>
-            </figure>
+        <div id="logo-div">
+            <img src="images/odin-lined.png" alt="Logo" id="logo">
+            <p id="logo-text">ODIN</p>
         </div>
+        <p>
+            Image by Halie West on 
+            <a href="https://unsplash.com/es/fotos/planta-de-hoja-verde-en-fotografia-de-primer-plano-25xggax4bSA">
+                Unsplash
+            </a>
+        </p>
     </section>
 
     <section id="form-section">
@@ -27,63 +31,75 @@
         </p>
         <form id="sign-up-form">
             <legend>Let's do this!</legend>
-            <label for="first-name">First Name</label>
-            <input
-              id="first-name"
-              class="name-input"
-              name="first-name"
-              type="text"
-              pattern="[A-Za-z ]{2,}"
-              onchange="nameValidation()"
-              required>
-            </input>
+            <div>
+                <label for="first-name">First Name</label>
+                <input
+                id="first-name"
+                class="name-input"
+                name="first-name"
+                type="text"
+                pattern="[A-Za-z ]{2,}"
+                onchange="nameValidation()"
+                required>
+                </input>
+            </div>
 
-            <label for="last-name">Last Name</label>
-            <input
-              id="last-name"
-              class="name-input"
-              name="last-name"
-              type="text"
-              pattern="[A-Za-z ]{2,}"
-              onchange="nameValidation()"
-              required>
-            </input>
+            <div>
+                <label for="last-name">Last Name</label>
+                <input
+                id="last-name"
+                class="name-input"
+                name="last-name"
+                type="text"
+                pattern="[A-Za-z ]{2,}"
+                onchange="nameValidation()"
+                required>
+                </input>
+            </div>
 
-            <label for="email">Email</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              onchange="entriesValidation()"
-              required></input>
+            <div>
+                <label for="email">Email</label>
+                <input
+                id="email"
+                name="email"
+                type="email"
+                onchange="entriesValidation()"
+                required></input>
+            </div>
 
-            <label for="phone-number">Phone Number</label>
-            <input
-              id="phone-number"
+            <div>
+                <label for="phone-number">Phone Number</label>
+                <input
+                  id="phone-number"
               name="phone-number"
               type="tel"
               onchange="entriesValidation()"
               required></input>
+            </div>
 
-            <label for="password">Password</label>
-            <input
-              id="password"
-              name="password"
-              type="password"
-              minlength="6"
-              maxlength="16"
-              onchange="passwordValidation()"
-              required>
-            </input>
+            <div>
+                <label for="password">Password</label>
+                <input
+                id="password"
+                name="password"
+                type="password"
+                minlength="6"
+                maxlength="16"
+                onchange="passwordValidation()"
+                required>
+                </input>
+            </div>
 
-            <label for="confirm-password">Confirm Password</label>
-            <input
-              id="confirm-password"
-              name="confirm-password"
-              type="password"
-              onchange="passwordValidation()"
-              required>
-            </input>
+            <div>
+                <label for="confirm-password">Confirm Password</label>
+                <input
+                id="confirm-password"
+                name="confirm-password"
+                type="password"
+                onchange="passwordValidation()"
+                required>
+                </input>
+            </div>
         </form>
 
         <button id="sign-up-btn" type="submit" form="sign-up-form">Create Account</button>
